@@ -1,0 +1,15 @@
+
+# Temporary Excel files
+~$*.xlsx
+~$*.xls
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Local dataset folder
+/Dataset/
